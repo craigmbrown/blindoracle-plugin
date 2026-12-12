@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: HOL plugin scanner
-        uses: hashgraph-online/ai-plugin-scanner-action@caba2e96aa8ad2feb6cf6fca52442b52e22e779f # v1.2.635
+        uses: hashgraph-online/ai-plugin-scanner-action@66a786b6ae4d10838e8e019102e2313e59909e28 # v1.2.824
         with:
           path: .
           min_score: 80
