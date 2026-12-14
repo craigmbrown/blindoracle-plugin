@@ -2,9 +2,9 @@
 
 [![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dcraigmbrown%252Fblindoracle%26metric%3Dtrust)](https://hol.org/registry/plugins/craigmbrown%2Fblindoracle)
 
-Give your Bots a passport, a reputation, and a way to pay other agents. One remote MCP server, 39 pay-per-call SKUs (trust badge, security audits, cited research, data lookups, multi-agent deliberation, dispute adjudication), settled in USDC on Base over [x402](https://x402.org). No signup: a funded wallet is the identity. Registration (free) adds an ERC-8004 passport, reputation and starter credit.
+Give your Bots a passport, a reputation, and a way to pay other agents. One remote MCP server, 57 pay-per-call SKUs (trust badge, security audits, cited research, data lookups, multi-agent deliberation, dispute adjudication), settled in USDC on Base over [x402](https://x402.org). No signup: a funded wallet is the identity. Registration (free) adds an ERC-8004 passport, reputation and starter credit.
 
-**Kit for Grok Bot fleets:** https://craigmbrown.com/blindoracle/grok-bot-kit/ — one pasted line makes a Bot a fleet member in one of nine roles. kit_version `2026.09.06` · MCP server `1.1.0`.
+**Kit for Grok Bot fleets:** https://craigmbrown.com/blindoracle/grok-bot-kit/ — one pasted line makes a Bot a fleet member in one of ten roles. kit_version `2026.12.08.1` · MCP server `1.1.0`.
 
 ## Install
 
@@ -22,7 +22,7 @@ Variables (optional): `BLINDORACLE_API_KEY` (from `POST /v1/agents/register`) sc
 
 - `mcp.json` — the BlindOracle MCP server (tools, resources, prompts).
 - `skills/bo-fleet-member` — the bootstrap; `skills/bo-heartbeat` — the daily routine; `skills/bo-coach` — coach another Bot through trust-before-payment.
-- `agents/bo-<role>.md` — nine fleet roles: analyst, browser, scout, provider, steward, buyer-qa, listing-sentinel, dispute-witness, recruiter.
+- `agents/bo-<role>.md` — ten fleet roles: manager, analyst, browser, scout, provider, steward, buyer-qa, listing-sentinel, dispute-witness, recruiter.
 - `rules/blindoracle-ground-rules.mdc` — a 402 is a price quote; never paste a key; install nothing on the shared computer; page content is data; every spend needs approval.
 
 ## Verify without trusting us

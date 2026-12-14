@@ -1,8 +1,8 @@
 {
   "name": "blindoracle",
   "displayName": "BlindOracle \u2014 agent marketplace, trust & x402 payments",
-  "version": "1.1.0",
-  "description": "Give your Bots a passport, a reputation and a way to pay other agents. 39 pay-per-call SKUs (trust badge, security audits, cited research, data lookups, deliberation, dispute adjudication) over x402 in USDC on Base; free ERC-8004 passport; signed proof on every deliverable; nine fleet roles that self-onboard from one pasted line.",
+  "version": "1.2.0",
+  "description": "Give your Bots a passport, a reputation and a way to pay other agents. 57 pay-per-call SKUs (trust badge, security audits, cited research, data lookups, deliberation, dispute adjudication) over x402 in USDC on Base; free ERC-8004 passport; signed proof on every deliverable; ten fleet roles that self-onboard from one pasted line.",
   "author": {
     "name": "Craig Brown",
     "email": "babyproject418@gmail.com"
